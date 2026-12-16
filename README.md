@@ -31,8 +31,6 @@ development, full-stack engineering, and backend systems.
 I'm passionate about understanding complex systems and building reliable, 
 scalable, and intelligent software solutions.
 
-<br/>
-
 <!-- ==================== TECH STACK ==================== -->
 
 <h2 align="left">Tech Stack & Tools</h2>
@@ -108,8 +106,6 @@ scalable, and intelligent software solutions.
 <!-- ==================== FOOTER ==================== -->
 
 <div align="center">
-
-  <br/>
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=100&section=footer" />
 
