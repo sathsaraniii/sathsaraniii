@@ -5,17 +5,17 @@
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2000&color=3B82F6&center=true&vCenter=true&repeat=false&width=500&height=35&lines=H+E+L+L+O+%2C++W+O+R+L+D+." alt="Hello World" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2000&color=7209b7&center=true&vCenter=true&repeat=false&width=500&height=35&lines=H+E+L+L+O+%2C++W+O+R+L+D+." alt="Hello World" />
 
   <br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=65&text=Sathsarani%20Amarasinghe&fontSize=36&fontColor=3B82F6" alt="Sathsarani Amarasinghe" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=65&text=Sathsarani%20Amarasinghe&fontSize=36&fontColor=9d4edd" alt="Sathsarani Amarasinghe" />
 
   <p>
     <i>At the intersection of code and intelligence.</i>
   </p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&color=3B82F6&center=true&vCenter=true&repeat=false&width=650&height=35&lines=Agentic+AI+%C2%B7+Machine+Learning+%C2%B7+Software+Engineering" alt="Technical Interests" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&color=9d4edd&center=true&vCenter=true&repeat=false&width=650&height=35&lines=Agentic+AI+%C2%B7+Machine+Learning+%C2%B7+Software+Engineering" alt="Technical Interests" />
 
 
 <!-- ==================== ABOUT ME ==================== -->
