@@ -21,9 +21,9 @@
 <!-- ==================== ABOUT ME ==================== -->
 
 I'm a final-year Computer Science and Engineering undergraduate at the 
-**University of Moratuwa**, specializing in **Data Science and Engineering**.
-My interests span **Agentic AI, Machine Learning, AI Observability, and 
-Software Engineering**, supported by hands-on experience in AI platform 
+University of Moratuwa, specializing in Data Science and Engineering.
+My interests span Agentic AI, Machine Learning, AI Observability, and 
+Software Engineering, supported by hands-on experience in AI platform 
 development, full-stack engineering, and backend systems.
 
 <!-- ==================== TECH STACK ==================== -->
